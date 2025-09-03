@@ -1,0 +1,73 @@
+/* 공통 변수 */
+:root {
+    /* 글자크기 (데스크탑) */
+    --main-title-70-b:4.375rem;
+    --main-sub-title-55-b:3.438rem;
+    --main-spon-34-M:2.125rem;
+    --main-spon-q-26-M:1.625rem;
+    --main-content-20-r:1.25rem;
+    /* 글자크기 (테블릿) */
+    --tablet-title-50-b:3.125rem;
+    --tablet-sub-title-40-b:2.5rem;
+    --tablet-spon-22-M:1.375rem;
+    --tablet-spon-q-20-M:1.25rem;
+    --tablet-content-16-r:1rem;
+    /* 글자크기 (모바일) */
+    --mobile-title-30-b:1.875rem;
+    --mobile-sub-title-25-b:1.563rem;
+    --mobile-spon-22-M:1.375rem;
+    --mobile-spon-q-20-M:1.25rem;
+    --mobile-content-14-r:0.875rem;
+    /* 색상 */
+    --color-white:#fff;
+    --color-gray:#f5f5f5;
+    --color-black:#000;
+    --color-point-orange-1:#FE9300;
+    --color-point-orange-2:#FF7300;
+    /* 행간,자간 */
+    --letter-2:0.02rem;
+    --line-150:150%;
+    --line-130:130%;
+    /* 굵기 */
+    --weight-bold:700;
+    --weight-semibold:600;
+    --weight-mediun:500;
+    /* 레이아웃정보 */
+/* 공통 css */
+}
+#wrap .bg {
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;    
+}
+#wrap .bg .container {
+    max-width: 1250px; min-width:320px; margin: 0 auto; height: 100vh; overflow: hidden;
+    background-color: rgba(255, 175, 175,0.5);
+    padding:200px 0 0;
+}
+#wrap .bg .container .sponsor_btn {
+    font-size: var(--main-spon-34-M);
+    font-weight: var(--weight-mediun);
+    letter-spacing: var(--letter-2);
+    color: var(--color-white);
+    background:linear-gradient(90deg, var(--color-point-orange-1), var(--color-point-orange-2));
+    display: inline-block; flex-flow:row nowrap; align-items: center; justify-content: center;
+    /* width: 422px; height: 54px; */
+    padding:10px 80px;
+    border-radius:100px;
+}
+#wrap .bg .container .sponsor_btn img {}
+#wrap .bg .container h2 {
+    text-align: center;
+    font-size: var(--main-sub-title-55-b);
+    font-weight: var(--weight-semibold);
+    line-height:var(--line-130);
+    letter-spacing: var(--letter-2);
+}
+#wrap .bg .container h2+p {
+    text-align: center;
+    font-size: var(--main-content-20-r);
+    font-weight: var(--weight-mediun);
+    line-height:var(--line-150);
+    letter-spacing: var(--letter-2);
+}
