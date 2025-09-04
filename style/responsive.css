@@ -1,0 +1,51 @@
+/* --------------태블릿 */
+@media screen and (max-width:1250px){
+    /* 전체 너비가 가변형, 좌우 여백 80px 으로 셋팅해야됨 (피그마에서 했던 것 처럼) */
+    /* ----------------------------------공통 */
+    #wrap .bg .container {padding:100px 80px;}
+    #wrap .bg .container h2 {font-size: var(--tablet-sub-title-40-b);}
+    /* ------------------태블릿(t 1250px) 1행 */
+    /* 이미지의 폭 변경 시 이미지 태그는 100%, 필요한 경우 부모(블록)에서만 */
+    #wrap .row1 #main_visual .logo {width: 100px; height: 100px;}
+    #wrap .row1 #main_visual .logo a img {width: 100%;}
+    #wrap .row1 #main_visual .title {font-size: var(--tablet-title-50-b);}
+    #wrap .bg .container .sponsor_btn {font-size: var(--mobile-spon-22-M); width: 344px; height: 50px;}
+    #wrap .row1 #main_visual .faq_btn > span {font-size: var(--tablet-spon-q-20-M)}
+    /* ------------------태블릿(t 1250px) 2행 */
+    #wrap .row2 #quiz .quiz_list > p {white-space: wrap;}
+    #wrap .row2 #quiz .quiz_current .status {width:356px; height:170px;}
+    #wrap .row2 #quiz .quiz_current .status dd {padding-top:22.5px;}
+    /* ------------------태블릿(t 1250px) 3행 */
+    /* ------------------태블릿(t 1250px) 4행 */
+    /* ------------------태블릿(t 1250px) 5행 */
+    }
+/* end 1250px */
+/* --------------모바일 */
+@media screen and (max-width:1024px) {
+    /* ----------------------------------공통 */
+    #wrap .bg .container {padding:80px 15px;}
+    #wrap .bg .container h2 {font-size: var(--mobile-sub-title-25-b);}
+    /* ------------------모바일(m 1024px) 1행 */
+    /* 이미지의 폭 변경 시 이미지 태그는 100%, 필요한 경우 부모(블록)에서만 */
+    #wrap .row1 #main_visual .logo {width: 50px; height: 50px;}
+    #wrap .row1 #main_visual .title {font-size: var(--mobile-title-30-b);}
+    #wrap .row1 #main_visual .faq_btn {margin-top:80px; float: none; text-align: center;}
+    /* ------------------모바일(m 1024px) 2행 */
+    #wrap .row2 #quiz {display: block;}
+    #wrap .row2 #quiz .quiz_list p {font-size: var(--mobile-spon-q-20-M);}
+    #wrap .row2 #quiz .quiz_list #quiz_frm  #quiz_a { font-size: var(--mobile-spon-q-20-M); width: 100%;}
+    #wrap .row2 #quiz .quiz_current .status {width: 350px; height: 182px; float: none; margin: 0 auto;}
+    #wrap .row2 #quiz .quiz_current > p {float: none; text-align: center;}
+    /* ------------------모바일(m 1024px) 3행 */
+    #wrap .row3 #story iframe {width: 100%;}
+    /* ------------------모바일(m 1024px) 4행 */
+    #wrap .row4 #message {height:max-content;}
+    #wrap .row4 #message p:nth-child(3) {width:100%;}
+    #wrap .row4 #message p:nth-child(3) img {width: 100%;}
+    /* ------------------모바일(m 1024px) 5행 */
+    #wrap .row5 #card_contents {height:max-content;} /* 100vh를 덮어씌워야 함. 카드가 아래로 나열되니까 */
+    #wrap .row5 #card_contents .card_wrap {display: block;} /* 세로로 그리드 준 것을 풀어야함 */
+    #wrap .row5 #card_contents .card_wrap li:nth-child(2) {margin:25px 0;}
+    #wrap .row5 #card_contents .card_wrap dl {background-repeat: no-repeat; background-size: cover; background-position: bottom;}
+}
+/* end 1024px */

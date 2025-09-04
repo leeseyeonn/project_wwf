@@ -8,28 +8,33 @@
     position: absolute; left:0; top:0;
     z-index:100;
 }
-#wrap .row1 #main_visual {position:relative; z-index:200;}
+#wrap .row1 #main_visual {position:relative; z-index:200;} /* z-index:100;에 대응하는 상대값이 있어야됨 */
 #wrap .row1 #main_visual .logo {}
 #wrap .row1 #main_visual .logo a {}
 #wrap .row1 #main_visual .logo a img {}
 #wrap .row1 #main_visual .logo a img {}
 #wrap .row1 #main_visual .title {
     font-size: var(--main-title-70-b);
+    color: var(--color-white);
     line-height: var(--line-130);
     text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
 }
-#wrap .row1 #main_visual .title > em {font-weight:var(--weight-bold);}
+#wrap .row1 #main_visual .title > em {font-weight:var(--weight-bold); color: var(--color-white); }
 #wrap .row1 #main_visual .sponsor_btn {
-    position: absolute; right: 414px; bottom: 168px;
 }
 #wrap .row1 #main_visual .sponsor_btn img {}
 #wrap .row1 #main_visual .faq_btn {
     background-color:var(--color-black); 
     padding:10px 60px;
-    display: inline-block; flex-flow: row nowrap;
+    display:flex;
+    flex-flow: row nowrap;
     justify-content: center; align-items: center;
     border-radius: 50px;
-    position: absolute; right: 0; bottom: 50px;
+    float: right;
+    margin-top:80px;
+    white-space:nowrap; gap:10px;
 }
 #wrap .row1 #main_visual .faq_btn img {}
 #wrap .row1 #main_visual .faq_btn > span {
@@ -38,16 +43,13 @@
     color: var(--color-white);
 }
 /* ----------------------------2행 퀴즈 */
-#wrap .row2 {background-image: url(../image/background_2.png);}
+#wrap .row2 {background-image: url(../image/background_2.png); padding: 100px 0;}
 #wrap .row2 #quiz {
     display: grid;
     grid-template-columns: 500px 1fr; /* 2개를 일정한 비율로 셋팅한다 */
     height: max-content;
-    padding-bottom: 201px;
 }
-#wrap .row2 #quiz > * /* 퀴즈에 들어간 모든 요소 */{
-    border: 2px solid red;
-} 
+#wrap .row2 #quiz > * /* 퀴즈에 들어간 모든 요소 */{} 
 #wrap .row2 #quiz .quiz_list {}
 #wrap .row2 #quiz .quiz_list h2 {color: var(--color-white); margin-bottom: 20px; letter-spacing: var(--letter-2);}
 #wrap .row2 #quiz .quiz_list > p {
@@ -64,13 +66,14 @@
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li input[id^=q] {display: none;}
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li input[id^=q]:checked + label {
     background-image:url(../image/check_on_icon.png);
-    
+    /* 체크 활성화 */
 }
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li label {
     background-image:url(../image/check_off_icon.png);
     background-repeat: no-repeat;
     padding-left:44px; line-height: 30px;
     display: inline-block;
+    /* 체크 비활성화 */
 }
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li #q30 {}
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li #q40 {}
@@ -86,7 +89,8 @@
     margin-top:20px;
 }
 #wrap .row2 #quiz .quiz_current {padding-top: 58.5px;}
-#wrap .row2 #quiz .quiz_current .status {width:585px; height:200px; border-radius:15px; overflow: hidden; float: right;
+#wrap .row2 #quiz .quiz_current .status {width:585px; height:200px; border-radius:15px;
+    overflow: hidden; /* 보더레디우스를 먹히기 위해서는 히든을 써줘야됨 */ float: right;
 }
 #wrap .row2 #quiz .quiz_current .status dt {
     color: var(--color-white);
@@ -106,14 +110,14 @@
 #wrap .row2 #quiz .quiz_current .status dd span {font-size: var(--main-spon-q-26-M); font-weight: var(--weight-mediun); }
 #wrap .row2 #quiz .quiz_current > p {color: var(--color-white); font-size: var(--main-content-20-r); float: right; margin: 20px 0 0;}
 /* ----------------------------3행 동영상 */
-#wrap .row3 {background-image: url(../image/background_3.png); padding-bottom: 200px;}
+#wrap .row3 {background-image: url(../image/background_3.png);}
 #wrap .row3 #story {display: flex; flex-flow: column nowrap; align-items: center; gap:80px;}
 #wrap .row3 #story h2 {}
 #wrap .row3 #story iframe {width: 698px; height: 360px;}
 #wrap .row3 #story .sponsor_btn {}
 #wrap .row3 #story .sponsor_btn img {}
 /* ----------------------------4행 결과 */
-#wrap .row4 {background-image: url(../image/background_4.png); padding-bottom: 200px;}
+#wrap .row4 {background-image: url(../image/background_4.png); padding-bottom: 100px;}
 #wrap .row4 #message {}
 #wrap .row4 #message h2 {text-align: left; font-weight: var(--weight-bold);  color: var(--color-white); margin-bottom: 50px;}
 #wrap .row4 #message h2 em {position: relative; font-weight: var(--weight-bold);}
@@ -122,17 +126,24 @@
     display: inline-block; position: absolute; left: 0; top: 0; width:100%; height: 90%; z-index:10;}
 #wrap .row4 #message h2 em span {
     color: var(--color-black); font-weight: var(--weight-bold); z-index: 11; position: relative;}
-#wrap .row4 #message > p { text-align: left; color: var(--color-white); margin-bottom: 50px; }
-#wrap .row4 #message p img {}
+#wrap .row4 #message > p { text-align: left; color: var(--color-white); margin-bottom: 50px;}
+#wrap .row4 #message p img {width:100%;}
 /* ----------------------------5행 카드 */
 #wrap .row5 {background-color: var(--color-gray); padding-bottom: 200px;}
 #wrap .row5 #card_contents {}
 #wrap .row5 #card_contents h2 {margin-bottom: 50px;}
-#wrap .row5 #card_contents > p {margin-bottom: 50px;}
+#wrap .row5 #card_contents > p {margin-bottom: 50px;
+    /* 한 줄 말줄임 처리 (br)제거 */
+    /* width: 300px; */
+    /* white-space:nowrap; */ /* 줄바꿈 안 한다는 뜻 */
+    /* overflow: hidden; */
+    /* text-overflow: ellipsis; */ /* 글자가 넘어갔으면 말줄임 표로 줄여라 */
+}
+#wrap .row5 #card_contents > p br {/* display: none; */}
 #wrap .row5 #card_contents .card_wrap {display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;}
-#wrap .row5 #card_contents .card_wrap li {}
+#wrap .row5 #card_contents .card_wrap li {background-color:var(--color-white); padding-bottom:25px;}
 #wrap .row5 #card_contents .card_wrap dl {text-align: center; width: 400px; height: 320px; position: relative;}
-#wrap .row5 #card_contents .card_wrap li:nth-child(1) dl {background-image: url(../image/card_image_1.png);}
+#wrap .row5 #card_contents .card_wrap li:nth-child(1) dl {background-image: url(../image/card_image_1.png); width: 100%;}
 #wrap .row5 #card_contents .card_wrap li:nth-child(1) dl::after {
     content: ''; display:block; 
     width:100%; height:100%;
@@ -140,7 +151,7 @@
     position: absolute; left:0; top:0;
     z-index:100;
 }
-#wrap .row5 #card_contents .card_wrap li:nth-child(2) dl {background-image: url(../image/card_image_2.png);}
+#wrap .row5 #card_contents .card_wrap li:nth-child(2) dl {background-image: url(../image/card_image_2.png); width: 100%;}
 #wrap .row5 #card_contents .card_wrap li:nth-child(2) dl::after {
     content: ''; display:block; 
     width:100%; height:100%;
@@ -148,7 +159,7 @@
     position: absolute; left:0; top:0;
     z-index:100;
 }
-#wrap .row5 #card_contents .card_wrap li:nth-child(3) dl {background-image: url(../image/card_image_3.jpg);}
+#wrap .row5 #card_contents .card_wrap li:nth-child(3) dl {background-image: url(../image/card_image_3.jpg);width: 100%;}
 #wrap .row5 #card_contents .card_wrap li:nth-child(3) dl::after {
     content: ''; display:block; 
     width:100%; height:100%;
@@ -169,5 +180,12 @@
 }
 #wrap .row5 #card_contents .card_wrap p {
     font-size: var(--main-content-20-r);
-    line-height: var(--line-150); text-align: center; background-color: var(--color-white); padding: 20px 15px 15px;
+    line-height: var(--line-150); text-align: center; background-color: var(--color-white); padding: 20px 15px 0 15px;
+    max-height: 185px; /* 반응형으로 인식하게 */
+    /* 말줄임 (...)처리 */
+    overflow: hidden;
+    display:-webkit-box; /* 브라우저 엔진 */
+    -webkit-line-clamp:3; /* 몇 줄 초과시 말줄임 처리 */
+    -webkit-box-orient: vertical;
+    text-overflow:ellipsis;  /* 말줄임 속성 */
 }
