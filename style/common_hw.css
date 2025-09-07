@@ -1,0 +1,62 @@
+:root {
+    /* 글자크기 */
+    /* -----데스크탑 */
+    ---70-b:4.375rem;
+    ---70-r:4.375rem;
+    ---50-b:3.125rem;
+    ---50:3.125rem;
+    ---44-b:2.75rem;
+    ---44:2.75rem;
+    ---34-b:2.125rem;
+    ---34:2.125rem;
+    ---34-r:2.125rem;
+    ---28:1.75rem;
+    ---24-b:1.5rem;
+    ---24:1.5rem;
+    ---20-b:1.25rem;
+    ---20:1.25rem;
+    ---20-r:1.25rem;
+    ---18:1.125rem;
+    ---14-b:0.875rem;
+    ---14:0.875rem;
+    /* 굵기 */
+    --b:700;
+    --r:400;
+    /* 색상 */
+    --white:#fff;
+    --gray:#f5f5f5;
+    --black:#000;
+    --point-orange-1:#FE9300;
+    --point-orange-2:#FF7300;
+    /* 행간 */
+    ---150:150%;
+    ---130:130%;
+    ---120:120%;
+}
+#wrap .bg {
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    padding: 100px;
+    
+}
+#wrap .bg .container {
+    border: 1px solid red; 
+    margin: 0 auto;
+    max-width: 1250px; min-width: 320px;
+    height: max-content;
+    
+}
+#wrap .bg .container .spon_btn {
+    display:block;
+    width:fit-content;
+    font-size: var(---34);
+    color: var(--white);
+    background:linear-gradient(90deg,var(--point-orange-1),var(--point-orange-2));
+    padding:10px 50px;
+    border-radius:50px;
+    margin: 0 auto;
+}
+#wrap h3 {
+    font-size: var(---50);
+    line-height: var(---120);}
